@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-labelledby="title">
+      <h1 id="title">Calculator</h1>
+      <div class="display">
+        <div id="expression" class="expression" aria-label="Current expression"></div>
+        <output id="result" class="result" aria-live="polite">0</output>
+        <p id="error" class="error" role="alert"></p>
+      </div>
+      <div id="keys" class="keys">
+        <button data-key="Escape" class="util" aria-label="Clear all">AC</button>
+        <button data-key="Backspace" class="util" aria-label="Delete last character">DEL</button>
+        <button data-key="%" class="util" aria-label="Percent">%</button>
+        <button data-key="/" class="op" aria-label="Divide">÷</button>
+        <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+        <button data-key="*" class="op" aria-label="Multiply">×</button>
+        <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+        <button data-key="-" class="op" aria-label="Subtract">−</button>
+        <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+        <button data-key="+" class="op" aria-label="Add">+</button>
+        <button data-key="sign" aria-label="Toggle positive or negative">+/−</button>
+        <button data-key="0">0</button>
+        <button data-key="." aria-label="Decimal point">.</button>
+        <button data-key="=" class="equals" aria-label="Equals">=</button>
+      </div>
+    </section>
+    <aside class="history" aria-labelledby="history-title">
+      <header>
+        <h2 id="history-title">History</h2>
+        <button id="clear-history">Clear history</button>
+      </header>
+      <p id="empty">No calculations yet. Press = to save one here.</p>
+      <ul id="history-list"></ul>
+    </aside>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
